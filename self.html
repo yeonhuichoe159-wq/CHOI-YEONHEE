@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>최연희 포트폴리오</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Playfair Display', serif;
+    background:#f7f2ea;
+    color:#3e342c;
+    overflow-x:hidden;
+    line-height:1.8;
+}
+
+.container{
+    width:100%;
+    max-width:1200px;
+    margin:auto;
+    padding:0 24px;
+}
+
+/* HEADER */
+
+header{
+    width:100%;
+    padding:40px 0 20px;
+    border-bottom:1px solid #ddd1c2;
+    background:#f7f2ea;
+    position:sticky;
+    top:0;
+    z-index:100;
+    backdrop-filter:blur(10px);
+}
+
+.header-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.logo h1{
+    font-size:54px;
+    font-weight:700;
+    color:#2e261f;
+}
+
+.logo p{
+    font-size:18px;
+    color:#8d7b69;
+    margin-top:6px;
+}
+
+nav{
+    display:flex;
+    gap:28px;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:#3e342c;
+    font-size:14px;
+    letter-spacing:2px;
+    transition:0.3s;
+}
+
+nav a:hover{
+    color:#b68b5a;
+}
+
+/* HERO */
+
+.hero{
+    padding:80px 0 60px;
+}
+
+.hero-card{
+    background:#efe4d5;
+    border-radius:30px;
+    padding:50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:40px;
+    flex-wrap:wrap;
+    box-shadow:0 15px 40px rgba(0,0,0,0.05);
+}
+
+.profile-group{
+    display:flex;
+    align-items:center;
+    gap:35px;
+    flex-wrap:wrap;
+}
+
+.profile-image{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    background:linear-gradient(135deg,#d9c6b3,#c9b19b);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    font-size:15px;
+    letter-spacing:2px;
+}
+
+.profile-info h2{
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.profile-info p{
+    font-size:16px;
+    color:#5b5045;
+    margin-bottom:6px;
+}
+
+/* SECTION */
+
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:60px;
+    color:#2f251d;
+}
+
+/* ABOUT */
+
+.about-box{
+    background:white;
+    padding:50px;
+    border-radius:28px;
+    text-align:center;
+    font-size:19px;
+    color:#5c5146;
+    box-shadow:0 15px 35px rgba(0,0,0,0.05);
+}
+
+/* TIMELINE */
+
+.timeline{
+    position:relative;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    width:2px;
+    height:100%;
+    background:#ccb49a;
+    transform:translateX(-50%);
+}
+
+.timeline-item{
+    position:relative;
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:70px;
+}
+
+.timeline-left{
+    width:45%;
+    text-align:right;
+    padding-right:50px;
+}
+
+.timeline-right{
+    width:45%;
+    padding-left:50px;
+}
+
+.timeline-dot{
+    position:absolute;
+    left:50%;
+    top:10px;
+    transform:translateX(-50%);
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#b68b5a;
+    border:4px solid #f7f2ea;
+}
+
+.timeline-year{
+    font-size:24px;
+    font-weight:700;
+    color:#9b7751;
+}
+
+.timeline-content{
+    background:white;
+    padding:28px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.05);
+}
+
+.timeline-content h3{
+    font-size:26px;
+    margin-bottom:10px;
+}
+
+.timeline-content p{
+    color:#6c6157;
+    font-size:16px;
+}
+
+/* CONTACT */
+
+.contact-card{
+    background:white;
+    padding:50px;
+    border-radius:28px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,0.05);
+}
+
+.contact-card p{
+    font-size:18px;
+    margin-bottom:14px;
+    color:#5a4d41;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:35px 20px;
+    border-top:1px solid #ddd1c2;
+    color:#857567;
+    font-size:14px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    body{
+        font-size:14px;
+    }
+
+    .container{
+        padding:0 16px;
+    }
+
+    header{
+        padding:25px 0 15px;
+    }
+
+    .header-inner{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .logo h1{
+        font-size:38px;
+    }
+
+    .logo p{
+        font-size:15px;
+    }
+
+    nav{
+        flex-direction:column;
+        gap:14px;
+        width:100%;
+        margin-top:12px;
+    }
+
+    nav a{
+        font-size:13px;
+    }
+
+    .hero{
+        padding:50px 0;
+    }
+
+    .hero-card{
+        padding:30px 24px;
+    }
+
+    .profile-group{
+        flex-direction:column;
+        align-items:flex-start;
+    }
+
+    .profile-image{
+        width:120px;
+        height:120px;
+        font-size:12px;
+    }
+
+    .profile-info h2{
+        font-size:30px;
+    }
+
+    .profile-info p{
+        font-size:14px;
+        word-break:break-all;
+    }
+
+    section{
+        padding:60px 0;
+    }
+
+    .section-title{
+        font-size:30px;
+        margin-bottom:40px;
+    }
+
+    .about-box{
+        padding:28px;
+        font-size:15px;
+    }
+
+    .timeline::before{
+        left:18px;
+    }
+
+    .timeline-item{
+        flex-direction:column;
+        padding-left:50px;
+    }
+
+    .timeline-left,
+    .timeline-right{
+        width:100%;
+        text-align:left;
+        padding:0;
+    }
+
+    .timeline-right{
+        margin-top:14px;
+    }
+
+    .timeline-dot{
+        left:18px;
+    }
+
+    .timeline-year{
+        font-size:18px;
+    }
+
+    .timeline-content{
+        padding:22px;
+    }
+
+    .timeline-content h3{
+        font-size:20px;
+    }
+
+    .timeline-content p{
+        font-size:14px;
+    }
+
+    .contact-card{
+        padding:28px;
+    }
+
+    .contact-card p{
+        font-size:15px;
+        word-break:break-all;
+    }
+
+    footer{
+        font-size:12px;
+        padding:25px 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="container">
+
+        <div class="header-inner">
+
+            <div class="logo">
+                <h1>최연희</h1>
+                <p>TRAVEL AGENCY CEO</p>
+            </div>
+
+            <nav>
+                <a href="#about">ABOUT</a>
+                <a href="#experience">EXPERIENCE</a>
+                <a href="#education">EDUCATION</a>
+                <a href="#contact">CONTACT</a>
+            </nav>
+
+        </div>
+
+    </div>
+</header>
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-card">
+
+            <div class="profile-group">
+
+                <div class="profile-image">
+                    PROFILE
+                </div>
+
+                <div class="profile-info">
+                    <h2>최연희</h2>
+                    <p>📞 010-2650-6166</p>
+                    <p>📍 광주광역시</p>
+                    <p>✉ best016@hanmail.net</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about">
+
+    <div class="container">
+
+        <h2 class="section-title">ABOUT</h2>
+
+        <div class="about-box">
+            여행을 단순한 이동이 아닌 특별한 경험으로 만드는 것을 목표로
+            여행사를 운영하고 있습니다.
+            고객 한 사람 한 사람의 감성과 취향을 담은 품격 있는 여행 서비스를 제공합니다.
+        </div>
+
+    </div>
+
+</section>
+
+<section id="experience">
+
+    <div class="container">
+
+        <h2 class="section-title">WORK HISTORY</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-left">
+                    <div class="timeline-year">CURRENT</div>
+                </div>
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-right">
+                    <div class="timeline-content">
+                        <h3>회사대표</h3>
+                        <p>여행사 운영 및 프리미엄 여행 상품 기획</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="education">
+
+    <div class="container">
+
+        <h2 class="section-title">EDUCATION</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-left">
+                    <div class="timeline-year">GRADUATED</div>
+                </div>
+
+                <div class="timeline-dot"></div>
+
+                <div class="timeline-right">
+                    <div class="timeline-content">
+                        <h3>전문대 졸업</h3>
+                        <p>College Education</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <div class="container">
+
+        <h2 class="section-title">CONTACT</h2>
+
+        <div class="contact-card">
+            <p>📞 010-2650-6166</p>
+            <p>✉ best016@hanmail.net</p>
+            <p>📍 광주광역시</p>
+        </div>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 CHOI YEON HEE PORTFOLIO. ALL RIGHTS RESERVED.
+</footer>
+
+<script>
+document.querySelectorAll('nav a').forEach(link => {
+
+    link.addEventListener('click', function(e){
+
+        e.preventDefault();
+
+        const target = document.querySelector(this.getAttribute('href'));
+
+        target.scrollIntoView({
+            behavior:'smooth'
+        });
+
+    });
+
+});
+</script>
+
+</body>
+</html>
